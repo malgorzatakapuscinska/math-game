@@ -1,4 +1,6 @@
+import type { SessionPlayerData } from "./session-player-data";
+
 export interface GameSession {
   id: number;
-  players: number[];
+  players: SessionPlayerData[];
 }
